@@ -6,6 +6,8 @@
 
 Built by **Amitav Biswas**, Senior Data & BI Analyst, for a digital product company in Bangladesh.
 
+Short version: [case study page](https://amitavbiswas.github.io/work/growth-usage-overview.html)
+
 ![Week view, sample data](screenshots/sample-week.png)
 
 *Drawn from the sample data in this repository. Every number in the pictures is invented.*
