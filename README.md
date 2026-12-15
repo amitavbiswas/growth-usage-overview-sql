@@ -121,7 +121,7 @@ python run_card.py 12
 python tests/test_cards.py
 ```
 
-`run_card.py` fills the filters the way Metabase does: `{{name}}` gets the value, and a `[[ ... ]]` part is dropped when its filter is empty. If your MySQL needs a password, add `-p` at the end of a `run_card.py` command.
+`run_card.py` fills the filters the way Metabase does: `{{name}}` gets the value, and a `[[ ... ]]` part is dropped when its filter is empty. If your MySQL user `root` has a password, set it in the `MYSQL_PWD` environment variable first. The runner and the tests both use it.
 
 ### Use it in Metabase
 

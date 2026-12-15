@@ -45,13 +45,12 @@ def run(card, compare="Week", date=None, plan=None, now=NOW_UTC, database="growt
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(allow_abbrev=False, epilog="Other options go to mysql, for example --port=3307")
     parser.add_argument("card", help="card number, for example 01 or 11a")
     parser.add_argument("--compare", default="Week", choices=["Day", "Week", "Month"])
     parser.add_argument("--date")
     parser.add_argument("--plan", choices=["Paid", "Trial", "Free"])
-    parser.add_argument("mysql", nargs=argparse.REMAINDER, help="extra mysql options, for example -p or --port=3307")
-    given = parser.parse_args()
-    rows = run(given.card, given.compare, given.date, given.plan, extra=given.mysql)
+    given, mysql_options = parser.parse_known_args()
+    rows = run(given.card, given.compare, given.date, given.plan, extra=mysql_options)
     for row in rows:
         print(" | ".join(f"{key}: {value}" for key, value in row.items()))
