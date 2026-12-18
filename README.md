@@ -1,14 +1,31 @@
+<!-- house-style -->
+<div align="center">
+
+<a href="https://amitavbiswas.github.io/work/growth-usage-overview.html"><img src="screenshots/sample-week.png" alt="Week view, drawn from the sample data in this repository" width="100%"></a>
+
 # Growth and Usage Overview (SQL)
 
-**Thirteen MySQL queries behind a Metabase dashboard that shows whether a shop management app is growing, being used and keeping its customers. One date, one plan filter, and the same comparison by day, week or month.**
+<p><b>Thirteen MySQL queries behind a growth and usage dashboard: active shops, activation, feature use and 12-month retention.</b></p>
 
-`MySQL 8` · `Metabase` · `Product analytics` · `Cohort retention` · `Window functions` · `CTEs` · `Bitmasks`
+<p><img src="https://img.shields.io/badge/MySQL-8-ffb547?style=flat-square&labelColor=070b1a&logo=mysql&logoColor=white" alt="MySQL 8">
+<img src="https://img.shields.io/badge/BI-Metabase-ffb547?style=flat-square&labelColor=070b1a&logo=metabase&logoColor=white" alt="BI Metabase">
+<img src="https://img.shields.io/badge/Python-tests-ffb547?style=flat-square&labelColor=070b1a&logo=python&logoColor=white" alt="Python tests">
+<img src="https://img.shields.io/badge/Data-sample%20only-ffb547?style=flat-square&labelColor=070b1a" alt="Data sample only"></p>
+
+<p><a href="https://amitavbiswas.github.io/work/growth-usage-overview.html">Case study</a> &nbsp;·&nbsp; <a href="#what-each-card-answers">What each card answers</a> &nbsp;·&nbsp; <a href="#run-it-yourself">Run it yourself</a> &nbsp;·&nbsp; <a href="#tests">Tests</a></p>
+
+</div>
+
+---
+
+| At a glance | |
+|---|---|
+| **Queries** | 13, one per dashboard card |
+| **Filters** | one date, one plan |
+| **Compare by** | day, week or month |
+| **Data** | made up, with tests |
 
 Built by **Amitav Biswas**, Senior Data & BI Analyst, for a digital product company in Bangladesh.
-
-Short version: [case study page](https://amitavbiswas.github.io/work/growth-usage-overview.html)
-
-![Week view, sample data](screenshots/sample-week.png)
 
 *Drawn from the sample data in this repository. Every number in the pictures is invented.*
 
@@ -171,3 +188,13 @@ More in the [code review](docs/REVIEW.md).
 ## Note on data
 
 Table and plan names are generalised. This repository holds no production data and no production screenshots.
+
+---
+
+<div align="center">
+
+<b>Amitav Biswas</b> · Senior Data &amp; BI Analyst · Dhaka, Bangladesh
+
+<a href="https://amitavbiswas.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="https://amitavbiswas.github.io/work/growth-usage-overview.html">Case study</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/amitavbiswas/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/amitavbiswas">More projects</a>
+
+</div>
